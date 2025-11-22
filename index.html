@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hasil Telaah Soal - Mapel Pilihan Pemasaran</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .tab-active {
+            background-color: #2563eb;
+            color: white;
+        }
+        .tab-inactive {
+            background-color: #e5e7eb;
+            color: #374151;
+        }
+        .tab-inactive:hover {
+            background-color: #d1d5db;
+        }
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <div class="p-4 min-h-screen">
+        <div class="max-w-full mx-auto">
+            <h1 class="text-2xl font-bold text-center text-blue-800 mb-2">HASIL TELAAH SOAL</h1>
+            <h2 class="text-lg text-center text-gray-600 mb-1">Mapel Pilihan Pemasaran</h2>
+            <h3 class="text-md text-center text-gray-500 mb-4">Asesmen Akhir Semester TA 2025/2026 | Penyusun: R. Lewenussa, S.Pd, M.Pd</h3>
+            
+            <!-- Tab Navigation -->
+            <div class="flex flex-wrap gap-2 mb-4 border-b">
+                <button onclick="showTab('ringkasan')" id="tab-ringkasan" class="px-4 py-2 font-medium rounded-t-lg tab-active">Ringkasan</button>
+                <button onclick="showTab('detail')" id="tab-detail" class="px-4 py-2 font-medium rounded-t-lg tab-inactive">Detail</button>
+                <button onclick="showTab('perbaikan')" id="tab-perbaikan" class="px-4 py-2 font-medium rounded-t-lg tab-inactive">Perbaikan</button>
+                <button onclick="showTab('rekomendasi')" id="tab-rekomendasi" class="px-4 py-2 font-medium rounded-t-lg tab-inactive">Rekomendasi</button>
+            </div>
+
+            <!-- Tab Content: Ringkasan -->
+            <div id="content-ringkasan" class="tab-content">
+                <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-7 gap-3 mb-6">
+                    <div class="bg-blue-500 text-white p-4 rounded-lg text-center shadow">
+                        <div class="text-3xl font-bold">20</div>
+                        <div class="text-sm">Total Soal PG</div>
+                    </div>
+                    <div class="bg-yellow-500 text-white p-4 rounded-lg text-center shadow">
+                        <div class="text-3xl font-bold">9</div>
+                        <div class="text-sm">Perbaiki Minor</div>
+                    </div>
+                    <div class="bg-red-500 text-white p-4 rounded-lg text-center shadow">
+                        <div class="text-3xl font-bold">11</div>
+                        <div class="text-sm">Perbaiki Mayor</div>
+                    </div>
+                    <div class="bg-red-700 text-white p-4 rounded-lg text-center shadow">
+                        <div class="text-3xl font-bold">3</div>
+                        <div class="text-sm">Kunci Salah</div>
+                    </div>
+                    <div class="bg-purple-500 text-white p-4 rounded-lg text-center shadow">
+                        <div class="text-3xl font-bold">8</div>
+                        <div class="text-sm">Level Tidak Ada</div>
+                    </div>
+                    <div class="bg-orange-500 text-white p-4 rounded-lg text-center shadow">
+                        <div class="text-3xl font-bold">2</div>
+                        <div class="text-sm">Bahasa Bermasalah</div>
+                    </div>
+                    <div class="bg-pink-500 text-white p-4 rounded-lg text-center shadow">
+                        <div class="text-3xl font-bold">7</div>
+                        <div class="text-sm">Distraktor Bermasalah</div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-4 rounded-lg shadow mb-4">
+                    <h3 class="font-bold text-lg mb-3">Distribusi Rekomendasi</h3>
+                    <div class="flex h-10 rounded-lg overflow-hidden">
+                        <div class="bg-yellow-400 flex items-center justify-center font-medium" style="width: 45%">Minor (45%)</div>
+                        <div class="bg-red-400 flex items-center justify-center font-medium text-white" style="width: 55%">Mayor (55%)</div>
+                    </div>
+                </div>
+
+                <div class="bg-red-50 border-l-4 border-red-500 p-4 rounded mb-4">
+                    <div class="flex items-start">
+                        <span class="text-3xl mr-3">⚠️</span>
+                        <div>
+                            <p class="font-bold text-red-700 text-lg">PERHATIAN: Ditemukan 3 Kunci Jawaban Bermasalah!</p>
+                            <ul class="text-red-600 mt-2 space-y-1">
+                                <li><strong>No. 8:</strong> Kunci A (wangi) → Seharusnya <strong>C</strong> (mencegah penumpukan & kuman)</li>
+                                <li><strong>No. 9:</strong> Kunci B (Kursi kerja) → Perlu diverifikasi, kurang tepat untuk konteks soal</li>
+                                <li><strong>No. 15:</strong> Kunci D (Mencetak dokumen) → Seharusnya <strong>C</strong> (Memproses pesanan & stok)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-orange-50 border-l-4 border-orange-500 p-4 rounded mb-4">
+                    <div class="flex items-start">
+                        <span class="text-3xl mr-3">📋</span>
+                        <div>
+                            <p class="font-bold text-orange-700 text-lg">PERHATIAN: 8 Soal Tanpa Level Kognitif!</p>
+                            <p class="text-orange-600">Soal nomor: <strong>3, 7, 11, 12, 13, 14, 15, 18</strong> tidak mencantumkan level kognitif di kisi-kisi.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab Content: Detail -->
+            <div id="content-detail" class="tab-content hidden">
+                <div class="overflow-x-auto">
+                    <table class="w-full bg-white rounded-lg shadow text-sm">
+                        <thead>
+                            <tr class="bg-blue-600 text-white">
+                                <th class="p-2 text-center">No</th>
+                                <th class="p-2 text-left">Materi</th>
+                                <th class="p-2 text-left">Indikator</th>
+                                <th class="p-2 text-center">Level</th>
+                                <th class="p-2 text-center">Kunci</th>
+                                <th class="p-2 text-center">Bahasa</th>
+                                <th class="p-2 text-center">Distraktor</th>
+                                <th class="p-2 text-center">Kesulitan</th>
+                                <th class="p-2 text-center">Rekomendasi</th>
+                            </tr>
+                        </thead>
+                        <tbody id="table-body">
+                            <!-- Table rows will be generated by JavaScript -->
+                        </tbody>
+                    </table>
+                    <p class="text-xs text-gray-500 mt-2 italic">* Klik baris untuk melihat catatan detail</p>
+                </div>
+            </div>
+
+            <!-- Tab Content: Perbaikan -->
+            <div id="content-perbaikan" class="tab-content hidden">
+                <div class="space-y-4">
+                    <h3 class="font-bold text-xl text-red-700 mb-4">🔧 Soal dengan Kunci Salah & Perbaikan Mayor</h3>
+                    
+                    <div class="bg-white p-5 rounded-lg shadow border-l-4 border-red-500">
+                        <div class="flex items-center mb-3">
+                            <span class="bg-red-600 text-white px-4 py-1 rounded-full font-bold mr-3">No. 8</span>
+                            <span class="bg-red-500 text-white px-3 py-1 rounded text-sm">⚠️ KUNCI SALAH</span>
+                        </div>
+                        <p class="text-sm mb-2"><strong>Soal:</strong> Mengapa penting untuk membuang sampah setiap hari?</p>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div>
+                                <p class="text-xs font-bold text-red-600 mb-1">❌ KUNCI LAMA: A</p>
+                                <p class="text-sm bg-red-50 p-2 rounded">Agar ruang kerja menjadi lebih wangi.</p>
+                            </div>
+                            <div>
+                                <p class="text-xs font-bold text-green-600 mb-1">✅ KUNCI BENAR: C</p>
+                                <p class="text-sm bg-green-50 p-2 rounded">Mencegah penumpukan sampah yang tidak sedap dipandang dan risiko kuman.</p>
+                            </div>
+                        </div>
+                        <p class="text-xs mt-2 text-gray-600"><strong>Alasan:</strong> Opsi A hanya menyebut "wangi" yang bukan alasan utama. Opsi C lebih komprehensif mencakup aspek visual dan kesehatan.</p>
+                    </div>
+
+                    <div class="bg-white p-5 rounded-lg shadow border-l-4 border-orange-500">
+                        <div class="flex items-center mb-3">
+                            <span class="bg-orange-600 text-white px-4 py-1 rounded-full font-bold mr-3">No. 9</span>
+                            <span class="bg-orange-500 text-white px-3 py-1 rounded text-sm">⚠️ KUNCI MERAGUKAN</span>
+                        </div>
+                        <p class="text-sm mb-2"><strong>Soal:</strong> Meja kerja yang paling sering terlewatkan saat dibersihkan...</p>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div>
+                                <p class="text-xs font-bold text-orange-600 mb-1">❓ KUNCI SAAT INI: B</p>
+                                <p class="text-sm bg-orange-50 p-2 rounded">Kursi kerja.</p>
+                            </div>
+                            <div>
+                                <p class="text-xs font-bold text-blue-600 mb-1">💡 SARAN REVISI SOAL:</p>
+                                <p class="text-sm bg-blue-50 p-2 rounded">Ubah pertanyaan menjadi "Area kerja yang paling sering terlewatkan..." agar kursi kerja menjadi jawaban yang tepat.</p>
+                            </div>
+                        </div>
+                        <p class="text-xs mt-2 text-gray-600"><strong>Catatan:</strong> Soal menyebut "meja kerja" tapi jawabannya "kursi kerja". Perlu konsistensi antara stem dan kunci.</p>
+                    </div>
+
+                    <div class="bg-white p-5 rounded-lg shadow border-l-4 border-red-500">
+                        <div class="flex items-center mb-3">
+                            <span class="bg-red-600 text-white px-4 py-1 rounded-full font-bold mr-3">No. 15</span>
+                            <span class="bg-red-500 text-white px-3 py-1 rounded text-sm">⚠️ KUNCI SALAH + BAHASA</span>
+                        </div>
+                        <p class="text-sm mb-2"><strong>Soal Asli:</strong> Dalam menunjang efisiensi kerja staff administrasi pemasaran dapat menggunakan platform e-commerce terutama untuk aktivitas kerjanya...</p>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div>
+                                <p class="text-xs font-bold text-red-600 mb-1">❌ KUNCI LAMA: D</p>
+                                <p class="text-sm bg-red-50 p-2 rounded">Mencetak dokumen legalitas perusahaan</p>
+                            </div>
+                            <div>
+                                <p class="text-xs font-bold text-green-600 mb-1">✅ KUNCI BENAR: C</p>
+                                <p class="text-sm bg-green-50 p-2 rounded">Memproses pesanan dan memantau stok produk</p>
+                            </div>
+                        </div>
+                        <p class="text-xs mt-2 text-gray-600"><strong>Alasan:</strong> Platform e-commerce digunakan untuk memproses pesanan dan stok, bukan mencetak dokumen. Kalimat soal juga perlu diperbaiki strukturnya.</p>
+                    </div>
+
+                    <div class="bg-white p-5 rounded-lg shadow border-l-4 border-yellow-500">
+                        <div class="flex items-center mb-3">
+                            <span class="bg-yellow-600 text-white px-4 py-1 rounded-full font-bold mr-3">No. 18</span>
+                            <span class="bg-yellow-500 text-white px-3 py-1 rounded text-sm">BAHASA BERBELIT</span>
+                        </div>
+                        <p class="text-sm mb-2"><strong>Soal Asli:</strong> "...maka anda dapat mencegah penumpukan laporan yang terlalu tinggi di atas lemari filling. Menurut anda, Akibat dari pencegahan penumpukan filling tersebut adalah..."</p>
+                        <div class="bg-green-50 p-3 rounded mt-2">
+                            <p class="text-xs font-bold text-green-600 mb-1">✅ REVISI:</p>
+                            <p class="text-sm">"Mengapa dokumen tidak boleh ditumpuk terlalu tinggi di atas lemari filing?"</p>
+                        </div>
+                        <p class="text-xs mt-2 text-gray-600"><strong>Alasan:</strong> Kalimat asli berbelit dan membingungkan. Revisi lebih langsung dan jelas.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab Content: Rekomendasi -->
+            <div id="content-rekomendasi" class="tab-content hidden">
+                <div class="space-y-4">
+                    <div class="bg-white p-5 rounded-lg shadow">
+                        <h3 class="font-bold text-xl text-blue-800 mb-4">📋 Pola Kelemahan Soal</h3>
+                        <ul class="space-y-2">
+                            <li class="flex items-start"><span class="text-red-500 mr-2 text-xl">•</span><span><strong>8 soal tanpa level kognitif</strong> di kisi-kisi (No. 3, 7, 11, 12, 13, 14, 15, 18)</span></li>
+                            <li class="flex items-start"><span class="text-red-500 mr-2 text-xl">•</span><span><strong>3 kunci jawaban salah/meragukan</strong> (No. 8, 9, 15)</span></li>
+                            <li class="flex items-start"><span class="text-red-500 mr-2 text-xl">•</span><span><strong>Distraktor tidak homogen</strong> - banyak opsi negatif/tidak masuk akal yang membuat jawaban mudah ditebak</span></li>
+                            <li class="flex items-start"><span class="text-red-500 mr-2 text-xl">•</span><span><strong>Level kognitif tidak sesuai konstruksi</strong> - C5, C6 diklaim tapi konstruksi soal tidak mencerminkan</span></li>
+                            <li class="flex items-start"><span class="text-red-500 mr-2 text-xl">•</span><span><strong>Beberapa kalimat soal berbelit</strong> dan membingungkan (No. 15, 18)</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-white p-5 rounded-lg shadow">
+                        <h3 class="font-bold text-xl text-green-800 mb-4">✅ Rekomendasi untuk Guru</h3>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div class="bg-green-50 p-4 rounded-lg border-l-4 border-green-500">
+                                <p class="font-bold text-green-700">1. Lengkapi Level Kognitif</p>
+                                <p class="text-sm">Semua soal di kisi-kisi WAJIB memiliki level kognitif (C1-C6).</p>
+                            </div>
+                            <div class="bg-green-50 p-4 rounded-lg border-l-4 border-green-500">
+                                <p class="font-bold text-green-700">2. Verifikasi Kunci Jawaban</p>
+                                <p class="text-sm">Lakukan peer review khusus untuk No. 8, 9, dan 15.</p>
+                            </div>
+                            <div class="bg-green-50 p-4 rounded-lg border-l-4 border-green-500">
+                                <p class="font-bold text-green-700">3. Perbaiki Distraktor</p>
+                                <p class="text-sm">Hindari opsi yang jelas salah/negatif. Buat distraktor yang masuk akal.</p>
+                            </div>
+                            <div class="bg-green-50 p-4 rounded-lg border-l-4 border-green-500">
+                                <p class="font-bold text-green-700">4. Sederhanakan Bahasa</p>
+                                <p class="text-sm">Gunakan kalimat langsung dan jelas, hindari berbelit-belit.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-5 rounded-lg shadow">
+                        <h3 class="font-bold text-xl text-purple-800 mb-4">📊 Distribusi Level Kognitif Saat Ini</h3>
+                        <div class="grid grid-cols-6 gap-2 text-center text-sm mb-3">
+                            <div class="bg-blue-100 p-2 rounded"><div class="font-bold">3</div><div class="text-xs">C1</div></div>
+                            <div class="bg-blue-200 p-2 rounded"><div class="font-bold">6</div><div class="text-xs">C2</div></div>
+                            <div class="bg-blue-300 p-2 rounded"><div class="font-bold">2</div><div class="text-xs">C3</div></div>
+                            <div class="bg-blue-400 p-2 rounded text-white"><div class="font-bold">0</div><div class="text-xs">C4</div></div>
+                            <div class="bg-blue-500 p-2 rounded text-white"><div class="font-bold">1</div><div class="text-xs">C5</div></div>
+                            <div class="bg-blue-600 p-2 rounded text-white"><div class="font-bold">1</div><div class="text-xs">C6</div></div>
+                        </div>
+                        <p class="text-sm text-red-600"><strong>Catatan:</strong> 8 soal tidak memiliki level kognitif di kisi-kisi. Level C5 dan C6 yang diklaim tidak sesuai dengan konstruksi soal yang masih sederhana.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-6 text-center text-sm text-gray-500">
+                Hasil Telaah Soal Mapel Pilihan Pemasaran - Dibuat dengan Claude AI
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const data = [
+            { no: 1, materi: "Merapikan area kerja", indikator: "Pentingnya menata dokumen", level: "C2", kunci: true, bahasa: true, distraktor: false, kesulitan: "Mudah", rekom: "Minor", catatan: "Opsi A dan D bersifat negatif/tidak masuk akal. Opsi C dan E mirip. Perlu distraktor lebih homogen." },
+            { no: 2, materi: "Merapikan area kerja", indikator: "Alat pembersih keyboard", level: "C3", kunci: true, bahasa: true, distraktor: false, kesulitan: "Mudah", rekom: "Minor", catatan: "Opsi B 'Jari tangan' terlalu tidak masuk akal sebagai distraktor." },
+            { no: 3, materi: "Merapikan area kerja", indikator: "Metode merapikan kabel", level: "-", kunci: true, bahasa: true, distraktor: true, kesulitan: "Mudah", rekom: "Mayor", catatan: "Level kognitif tidak dicantumkan di kisi-kisi. Opsi A negatif ganda." },
+            { no: 4, materi: "K3 penanganan tumpahan", indikator: "Langkah penanganan tumpahan", level: "C2", kunci: true, bahasa: true, distraktor: true, kesulitan: "Sedang", rekom: "Minor", catatan: "Soal baik, kontekstual dengan K3." },
+            { no: 5, materi: "Prinsip 5S", indikator: "Manfaat prinsip 5S", level: "C3", kunci: true, bahasa: true, distraktor: false, kesulitan: "Mudah", rekom: "Minor", catatan: "Level C3 kurang sesuai, lebih ke C2. Opsi B, C, D, E bersifat negatif/tidak masuk akal." },
+            { no: 6, materi: "Hazard control", indikator: "Tindakan pencegahan bahaya", level: "C1", kunci: true, bahasa: true, distraktor: false, kesulitan: "Mudah", rekom: "Minor", catatan: "Opsi B-E semua negatif, membuat jawaban terlalu mudah ditebak." },
+            { no: 7, materi: "Menjaga kerapian", indikator: "Kerapian meja kerja", level: "-", kunci: true, bahasa: true, distraktor: true, kesulitan: "Mudah", rekom: "Mayor", catatan: "Level kognitif tidak dicantumkan di kisi-kisi." },
+            { no: 8, materi: "K3/5S", indikator: "Pentingnya membuang sampah", level: "C1", kunci: false, bahasa: true, distraktor: false, kesulitan: "Mudah", rekom: "Mayor", catatan: "⚠️ KUNCI SALAH: A (wangi) tidak tepat, seharusnya C (mencegah penumpukan & kuman)." },
+            { no: 9, materi: "K3 lingkungan kerja", indikator: "Area terabaikan saat dibersihkan", level: "C5", kunci: false, bahasa: true, distraktor: false, kesulitan: "Sulit", rekom: "Mayor", catatan: "⚠️ KUNCI MERAGUKAN: B (Kursi kerja) kurang tepat. Level C5 tidak sesuai konstruksi soal." },
+            { no: 10, materi: "K3 keselamatan listrik", indikator: "Penanganan kabel terkelupas", level: "C2", kunci: true, bahasa: true, distraktor: true, kesulitan: "Sedang", rekom: "Minor", catatan: "Soal baik dan kontekstual." },
+            { no: 11, materi: "Jenis surat bisnis", indikator: "Korespondensi untuk pemasaran", level: "-", kunci: true, bahasa: true, distraktor: true, kesulitan: "Sedang", rekom: "Mayor", catatan: "Level kognitif tidak dicantumkan." },
+            { no: 12, materi: "Jenis surat bisnis", indikator: "Etika korespondensi bisnis", level: "-", kunci: true, bahasa: true, distraktor: true, kesulitan: "Mudah", rekom: "Mayor", catatan: "Level kognitif tidak dicantumkan." },
+            { no: 13, materi: "Jenis surat bisnis", indikator: "Sikap staf administrasi", level: "-", kunci: true, bahasa: true, distraktor: true, kesulitan: "Mudah", rekom: "Mayor", catatan: "Level kognitif tidak dicantumkan." },
+            { no: 14, materi: "Tugas pokok staf", indikator: "Tugas staf administrasi pemasaran", level: "-", kunci: true, bahasa: true, distraktor: true, kesulitan: "Mudah", rekom: "Mayor", catatan: "Level kognitif tidak dicantumkan." },
+            { no: 15, materi: "Tugas pokok staf", indikator: "Aplikasi penunjang efisiensi", level: "-", kunci: false, bahasa: false, distraktor: false, kesulitan: "Sedang", rekom: "Mayor", catatan: "⚠️ KUNCI SALAH: D (Mencetak dokumen) tidak tepat untuk platform e-commerce. Seharusnya C. Kalimat soal membingungkan." },
+            { no: 16, materi: "Membersihkan area kerja", indikator: "Bahaya laci terbuka", level: "C2", kunci: true, bahasa: true, distraktor: true, kesulitan: "Mudah", rekom: "Minor", catatan: "Soal baik dan kontekstual K3." },
+            { no: 17, materi: "K3 lingkungan kantor", indikator: "Tindakan cepat tumpahan kopi", level: "C2", kunci: true, bahasa: true, distraktor: true, kesulitan: "Mudah", rekom: "Minor", catatan: "Soal baik dengan skenario kontekstual." },
+            { no: 18, materi: "K3 lingkungan kantor", indikator: "Penumpukan dokumen", level: "-", kunci: true, bahasa: false, distraktor: true, kesulitan: "Sedang", rekom: "Mayor", catatan: "Level kognitif tidak dicantumkan. Kalimat soal berbelit-belit dan membingungkan." },
+            { no: 19, materi: "K3 lingkungan kantor", indikator: "Pelaporan stop kontak berbahaya", level: "C2", kunci: true, bahasa: true, distraktor: true, kesulitan: "Mudah", rekom: "Minor", catatan: "Soal baik dengan skenario realistis." },
+            { no: 20, materi: "K3 lingkungan kantor", indikator: "Solusi kabel melintang", level: "C6", kunci: true, bahasa: true, distraktor: true, kesulitan: "Sedang", rekom: "Minor", catatan: "Level C6 kurang sesuai, lebih ke C3. Soal kontekstual." }
+        ];
+
+        let expandedRow = null;
+
+        function showTab(tabName) {
+            // Hide all tabs
+            document.querySelectorAll('.tab-content').forEach(content => {
+                content.classList.add('hidden');
+            });
+            
+            // Remove active class from all buttons
+            document.querySelectorAll('[id^="tab-"]').forEach(btn => {
+                btn.classList.remove('tab-active');
+                btn.classList.add('tab-inactive');
+            });
+            
+            // Show selected tab
+            document.getElementById('content-' + tabName).classList.remove('hidden');
+            document.getElementById('tab-' + tabName).classList.remove('tab-inactive');
+            document.getElementById('tab-' + tabName).classList.add('tab-active');
+        }
+
+        function getRekomClass(rekom) {
+            if (rekom === "Minor") return "bg-yellow-100 text-yellow-800";
+            if (rekom === "Mayor") return "bg-red-100 text-red-800";
+            return "bg-green-100 text-green-800";
+        }
+
+        function toggleRow(no) {
+            if (expandedRow === no) {
+                expandedRow = null;
+            } else {
+                expandedRow = no;
+            }
+            renderTable();
+        }
+
+        function renderTable() {
+            const tbody = document.getElementById('table-body');
+            tbody.innerHTML = '';
+            
+            data.forEach((item, idx) => {
+                // Main row
+                const tr = document.createElement('tr');
+                tr.className = `border-b cursor-pointer hover:bg-gray-50 ${idx % 2 === 0 ? 'bg-white' : 'bg-gray-50'} ${!item.kunci ? 'bg-red-50' : ''}`;
+                tr.onclick = () => toggleRow(item.no);
+                
+                tr.innerHTML = `
+                    <td class="p-2 text-center font-medium">${item.no}</td>
+                    <td class="p-2 text-xs">${item.materi}</td>
+                    <td class="p-2 text-xs">${item.indikator}</td>
+                    <td class="p-2 text-center ${item.level === '-' ? 'text-red-600 font-bold' : ''}">${item.level}</td>
+                    <td class="p-2 text-center ${item.kunci ? 'text-green-600' : 'text-red-600'} font-bold">${item.kunci ? '✓' : '✗'}</td>
+                    <td class="p-2 text-center ${item.bahasa ? 'text-green-600' : 'text-red-600'} font-bold">${item.bahasa ? '✓' : '✗'}</td>
+                    <td class="p-2 text-center ${item.distraktor ? 'text-green-600' : 'text-red-600'} font-bold">${item.distraktor ? '✓' : '✗'}</td>
+                    <td class="p-2 text-center text-xs">${item.kesulitan}</td>
+                    <td class="p-2 text-center">
+                        <span class="px-2 py-1 rounded text-xs font-medium ${getRekomClass(item.rekom)}">${item.rekom}</span>
+                    </td>
+                `;
+                tbody.appendChild(tr);
+                
+                // Expanded row
+                if (expandedRow === item.no) {
+                    const trExpanded = document.createElement('tr');
+                    trExpanded.className = 'bg-blue-50';
+                    trExpanded.innerHTML = `
+                        <td colspan="9" class="p-3">
+                            <div class="text-sm"><span class="font-bold">📝 Catatan:</span> ${item.catatan}</div>
+                        </td>
+                    `;
+                    tbody.appendChild(trExpanded);
+                }
+            });
+        }
+
+        // Initialize on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            renderTable();
+            showTab('ringkasan');
+        });
+    </script>
+</body>
+</html>
